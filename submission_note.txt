@@ -1,0 +1,5 @@
+
+Assignment Submission Note:
+
+Please find my assignment attached.
+I created a basic browser automation workflow using Python and Selenium for job portal interaction and automated job search demonstration.
